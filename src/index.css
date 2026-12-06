@@ -106,6 +106,13 @@ input, textarea { font-family: inherit; }
 .ciri-list .tajuk { font-weight: 600; font-size: 1rem; line-height: 1.6; }
 .ciri-list .huraian { display: block; color: var(--hero-dim); font-size: 1rem; line-height: 1.6; }
 
+/* ---------- Kredit pencipta ---------- */
+.kredit-bar {
+  text-align: center; font-size: .8rem; line-height: 1.5;
+  padding: .5rem 1rem; background: #0b3d2e; color: #f7f1de;
+}
+.kredit-bar a { color: #e9c979; text-decoration: underline; }
+
 /* ---------- Nav ---------- */
 .topnav {
   position: sticky; top: 0; z-index: 20; border-bottom: 1px solid var(--border);

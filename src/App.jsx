@@ -291,10 +291,19 @@ export function App() {
     setHajat((cur) => cur.filter((h) => h.id !== id))
   }
 
+  const kreditBar = (
+    <div className="kredit-bar">
+      Dibina oleh{' '}
+      <a href="mailto:drfendiameen@gmail.com">drfendiameen@gmail.com</a>
+      {' · '}Powered by Muse
+    </div>
+  )
+
   // ---- Halaman utama (landing page) ----
   if (paparan === 'landing') {
     return (
       <div className="landing">
+        {kreditBar}
         <main>
           <p className="welcome">
             <MoonStar size={16} aria-hidden />
@@ -356,6 +365,7 @@ export function App() {
 
   return (
     <div>
+      {kreditBar}
       {/* ---------- Navigasi utama ---------- */}
       <nav aria-label="Navigasi utama" className="topnav">
         <div className="wrap">
